@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+</head>
+<body>
+    <h1><i>Registration Form</i></h1>
+    <form>
+      
+    
+        <!-- form validation -->
+        <label for="username">Username:</label>
+        <input type="text" name="username"
+        required="required" /></title><br />
+        <label for="password">Password:</label>
+        <input type="password" name="password"
+        required="required" />
+
+        <!-- Grouping form elements -->
+
+        <fieldset>
+            <legend>Contact details</legend>
+            <label>Email:<br />
+            <input type="text" name="email" /></label><br />
+            <label>Mobile:<br />
+            <input type="text" name="mobile" /></label><br />
+            <label>Telephone:<br />
+            <input type="text" name="telephone" /></label>
+        </fieldset>
+
+<br/>
+        <!-- labelling form controls -->
+         <label>Age: <input type="text" name="age" /></label>
+ <br />
+        Gender:
+            <input id="female" type="radio" name="gender"
+            value="f">
+            <label for="female">Female</label>
+            <input id="male" type="radio" name="gender" 
+            value="m">
+            <label for="male">Male</label>
+            <input id="others" type="radio" name="gender" 
+            value="m">
+            <label for="others">others</label>
+
+
+
+
+        <!-- Text area -->
+        <p>write some words regarding your work expericence</p>
+            <textarea name="comments" cols="20" rows="4">
+            Discribe your self...
+            </textarea>
+
+        <!-- Radio button -->
+        <p>Which programming language are you fully proficient in for coding?
+
+            <input type="radio" name="coding language" value="HTML/CSS"
+            checked="checked" /> HTML/CSS
+            <input type="radio" name="coding language" value="python" />
+            PYTHON
+            <input type="radio" name="coding language" value="others" />
+            others
+        </p>
+        <!-- Drop down list box -->
+        <p>If you are proficient in any other programming language, is it among these?</p>
+            <select name="languages">
+                <option value="C lnaguae">C Language</option>
+                <option value="jawa">Jawa</option>
+                <option value="jawascript">Jawascript</option>
+                <option value="transcript">Transcript</option>
+                <option value="others">Other</option>
+
+            </select>
+        
+        <!-- Checkbox -->
+        <p>what you're doing in your free time.?
+            <br />
+            <input type="checkbox" name="service"
+            value="coding" checked="checked" /> coding
+            <input type="checkbox" name="service"
+            value="playing cricket" /> playing cricket
+            <input type="checkbox" name="service"
+            value="warching Tv" /> watching TV
+        </p>
+
+        <!-- muultiple select box -->
+         <p>
+            Which of the following programming languages do you use? <br/>
+            (You may choose multiple options by holding the Control key on a PC or the Command key on a Mac while making your selection.)
+         </p>
+            <select name="programming languages" size="4"
+                multiple="multiple">
+                <option value="nodejs" selected="selected">
+                nodejs</option>
+                <option value="figma">figma</option>
+                <option value="c# language"
+                selected="selected">c# language</option>
+                <option value="c++ language">c++ language</option>
+            </select>
+
+        <!-- file input box -->
+        <p>Upload your short intro in MP3 format:</p>
+            <input type="file" name="user-song" /><br />
+            <input type="submit" value="Upload" />
+
+        <!-- submit button -->
+        <p>Subscribe to our company survices using Email:</p>
+            <input type="text" name="email" />
+            <input type="submit" name="subscribe"
+            value="Subscribe" />
+      
+    </form>
+  
+</body>
+</html>
